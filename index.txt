@@ -6,5 +6,5 @@ This repository is created to demonstrate:
 - Staging and committing changes
 - Pushing changes to GitHub
 - Pulling updates from the remote repository
-
+- chnages made in remore repository
 Created by: Shivam Garg
